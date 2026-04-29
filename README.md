@@ -1,6 +1,10 @@
 # Recipe Sharing App
 
-This project is a full-stack web application for sharing and managing recipes. It allows users to register, log in, create recipes, an## What this project does
+This project is a full-stack web application for sharing and managing recipes. It allows users to register, log in, create recipes, and manage their own content with secure access and user-based permissions.
+
+---
+
+## What this project does
 
 * Allows users to create an account and log in securely
 * Creates, updates, and deletes recipes (CRUD operations)
@@ -81,4 +85,4 @@ npm run dev
 * It demonstrates authentication, authorization, and user-based access control
 * JWT is used for secure authentication and protected routes
 * MongoDB is used for storing users and recipes
-* The application focuses on CRUD operations and resource ownership management 
+* The application focuses on CRUD operations and resource ownership management
